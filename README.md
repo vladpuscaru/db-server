@@ -32,9 +32,10 @@ Feel free to use the included `api.postman_collection.json`
 # Thought Process
 
 I spent roughly 4 hours on the assignment and I tried to dedicate most of the time to the schema design.
-- First, I decided on the PostgreSQL database. I knew I wanted an SQL-based db because I had to deal with aggregations and I chose PostgreSQL because I am familiar with it checks the initial requirements I had in mind: SQL-based, efficient joins, possiblity of creating indices (even though I didn't end up creating one in the end).
+- First, I decided on the PostgreSQL database. I knew I wanted an SQL-based db because I had to deal with aggregations and I chose PostgreSQL because I am familiar with it and it checks the requirements I had in mind: SQL-based, efficient joins, possiblity of creating indices (even though I didn't end up creating one in the end).
 - After that, I spend most of the time designing a schema that was optimized for READ. The solution I ended up with is not complicated, and it accepts more complex write methods in the favour of very fast access for common read methods.
 - After designing the schema, I spent the last hour or so writing the api code and the SQL queries. I did use ChatGPT to help with generating the queries.
+- Finally, I wrote this README.md
 
 The general idea is that I treated the assignment more as a database design and query assignment, rather than an API, production application assignment (this is what I understood from the requirements at least).
 For a more production-ready version, I would definitely add the following:
