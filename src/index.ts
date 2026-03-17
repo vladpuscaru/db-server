@@ -12,14 +12,6 @@ const asyncHandler =
 		(req: Request, res: Response, next: NextFunction) =>
 			Promise.resolve(fn(req, res, next)).catch(next);
 
-const getSqlCommand = (sqlFile: string, params: Record<string, string>): string => {
-	let sql = fs.readFileSync(sqlFile, "utf-8");
-	for (const key in params) {
-		sql = sql.replaceAll(`{{${key}}}`, params[key]);
-	}
-	return sql;
-}
-
 const app = express();
 app.use(express.json());
 
